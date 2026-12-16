@@ -18,3 +18,20 @@
 @media(max-width:600px){.portrait{height:auto}.portrait img{height:330px}.demo-banner{padding:12px 20px}.inquiry-panel{padding:25px}.hero .button{white-space:normal;text-align:center}h1{font-size:clamp(2.5rem,10vw,3rem)}}
 
 @media(max-width:400px){#booking-preview legend{font-size:14px;max-width:210px;white-space:normal;overflow-wrap:anywhere}#booking-preview fieldset{margin-inline:0}}
+/* Keep controls and enlarged text inside their grid tracks. */
+body{overflow-wrap:anywhere}
+.header{height:auto;min-height:94px}
+.brand>span{flex-shrink:0}
+.skip-link:not(:focus){clip-path:inset(100%)}
+.skip-link:focus{max-width:calc(100% - 32px)}
+textarea:focus-visible{outline:3px solid #a55c23;outline-offset:4px}
+main :focus-visible{scroll-margin-block:110px 12px}
+.contact :is(.inquiry-panel,form,.field,select,input,textarea),#booking-preview select{min-width:0;max-width:100%}
+@media(max-width:600px){
+  .header{min-height:76px}
+  .contact{grid-template-columns:minmax(0,1fr)}
+  .inquiry-panel{padding:16px}
+  .contact .form :is(input,textarea,select){padding-inline:6px}
+  .contact .form input[type=checkbox]{flex-shrink:0}
+  .header .brand{min-width:0}
+}
