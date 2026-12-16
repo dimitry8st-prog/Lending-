@@ -21,7 +21,7 @@
 /* Keep controls and enlarged text inside their grid tracks. */
 body{overflow-wrap:anywhere}
 .header{height:auto;min-height:94px}
-.brand>span{flex-shrink:0}
+.brand>span{flex-shrink:0;min-width:2.4em;min-height:2.4em;white-space:nowrap;line-height:1}
 .skip-link:not(:focus){clip-path:inset(100%)}
 .skip-link:focus{max-width:calc(100% - 32px)}
 textarea:focus-visible{outline:3px solid #a55c23;outline-offset:4px}
