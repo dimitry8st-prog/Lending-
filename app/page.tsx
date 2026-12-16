@@ -22,9 +22,9 @@ export default function Home() {
   return (
     <>
       <aside className="demo-banner" aria-label="О демонстрации">Портфолио Степанова Д.А. · Анна Миронова — вымышленный специалист. <a href="https://st8dom.ru/cases/psychologist-landing/">О проекте на портале ДИС</a></aside>
-      <a className="skip-link" href="#top">К содержанию</a>
       <header className="header">
-        <a className="brand" href="#top" aria-label="На главную">
+        <a className="skip-link" href="#top">К содержанию</a>
+        <a className="brand" href="#top">
           <span>АМ</span><strong>Анна Миронова<small>психолог-консультант</small></strong>
         </a>
         <nav aria-label="Основная навигация">
