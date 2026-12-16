@@ -20,6 +20,6 @@ test("production page offers a real portal inquiry and labels fictional content"
 test("SEO assets are packaged in the public output", async () => {
   const robots = await readFile(new URL("../dist/client/robots.txt", import.meta.url), "utf8");
   const sitemap = await readFile(new URL("../dist/client/sitemap.xml", import.meta.url), "utf8");
-  assert.match(robots, /Sitemap:/);
+  assert.match(robots, /Sitemap: https:\/\/st8dom\.ru\/sitemap\.xml/);
   assert.match(sitemap, /https:\/\/st8dom.ru\/demos\/psychologist\//);
 });
